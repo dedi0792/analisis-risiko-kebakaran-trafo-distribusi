@@ -1,0 +1,6 @@
+Gardu,K_puncak,T_maks,durasi_puncak,rasio_dasar,θh prediksi ML [°C],Zona prediksi ML,θh simulasi IEC [°C],Zona simulasi IEC
+GD-01,0.75,31.0,3.0,0.4,70.9,Aman,70.0,Aman
+GD-02,0.98,33.0,4.0,0.45,93.2,Aman,91.9,Aman
+GD-03,1.18,32.0,3.5,0.5,107.3,Aman,108.6,Aman
+GD-04,1.32,34.0,4.5,0.45,125.7,Waspada,126.2,Waspada
+GD-05,1.55,33.0,3.0,0.4,138.4,Bahaya,139.2,Waspada

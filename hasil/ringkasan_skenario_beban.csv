@@ -1,0 +1,5 @@
+Skenario,θo maks [°C],θh maks [°C],Menit θh > 120 °C,Menit θh > 140 °C,Penuaan [hari ekuivalen/hari]
+80 % (normal),61.3,76.0,0,0,0.02
+100 % (penuh),70.5,91.3,0,0,0.06
+120 % (beban lebih),81.2,108.8,0,0,0.33
+150 % (beban lebih berat),99.5,138.6,172,0,7.78

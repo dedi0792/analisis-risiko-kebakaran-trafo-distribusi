@@ -1,0 +1,10 @@
+No,Parameter,Kata panduan,Deviasi,Penyebab,Konsekuensi,Pengaman yang ada,Rekomendasi
+1,Arus beban,Lebih,Beban lebih,"Pertumbuhan pelanggan, beban puncak malam (WBP), manuver jaringan","Suhu hot-spot naik, penuaan isolasi dipercepat, gas dekomposisi, kebakaran","Fuse TM (cut-out), NH fuse PHB-TR","Pengukuran beban berkala, sisip/mutasi trafo, pemantauan termal (bagian 6-9)"
+2,Arus beban,Tidak seimbang,Ketidakseimbangan beban antar-fasa,Penyambungan pelanggan 1 fasa tidak merata,"Arus netral tinggi, pemanasan lokal, rugi-rugi naik",NH fuse per jurusan,Penyeimbangan beban berkala
+3,Suhu lingkungan,Lebih,Suhu sekitar trafo tinggi,"Siang hari tropis, gardu tertutup dengan ventilasi buruk","Suhu minyak atas naik, kapasitas aman trafo turun",Ventilasi alami,"Perbaikan ventilasi, derating trafo pada lokasi panas"
+4,Level minyak,Kurang,Kebocoran minyak,"Korosi tangki, gasket rusak, pencurian minyak","Pendinginan turun, isolasi melemah, tumpahan ke lingkungan",Inspeksi visual,"Inspeksi rutin, bak penampung minyak"
+5,Tekanan tangki,Lebih,Tekanan berlebih di dalam tangki,"Busur api internal, gas hasil dekomposisi minyak","Tangki pecah, minyak menyembur, fireball / pool fire",Proteksi arus lebih (fuse),"Pressure relief device, proteksi yang lebih cepat"
+6,Kualitas minyak,Lain dari,Kadar air/gas terlarut tinggi,"Penuaan, masuknya kelembapan","Tegangan tembus turun, gelembung gas saat hot-spot > 140 °C",Uji tegangan tembus (jika ada),Uji minyak / DGA berkala untuk trafo kritis
+7,Tegangan,Lebih,Surja petir / switching,"Sambaran petir, operasi pemutus","Flashover, kerusakan isolasi belitan",Lightning arrester,Pemeliharaan arrester dan pembumian
+8,Arus,Sangat lebih,Hubung singkat sisi TR,"Pohon, hewan, kabel rusak",Gaya elektromagnetik & panas pada belitan,NH fuse,"Koordinasi proteksi, rabas pohon"
+9,Jarak / tata letak,Kurang,Gardu terlalu dekat dengan bangunan,Keterbatasan lahan di permukiman padat,Radiasi termal dan api menjalar ke rumah warga,-,"Jarak aman, dinding tahan api, bak penampung (bagian 11-12)"

@@ -1,0 +1,4 @@
+Kondisi,f_IE [/tahun],"Gangguan terisolasi (trafo rusak, aman) [/tahun]","Tidak terisolasi, tangki utuh (trafo hangus di dalam) [/tahun]",Tumpahan minyak tanpa api (pencemaran) [/tahun],POOL FIRE [/tahun]
+"A. Normal (0,85)",0.000125,0.00011250000000000001,8.75e-06,1.875e-06,1.875e-06
+"B. Berat (1,05)",0.0006550000000000001,0.0005895000000000001,4.585e-05,9.825e-06,9.825e-06
+"C. Beban lebih (1,25)",0.00489,0.004401,0.0003423,7.335000000000001e-05,7.335000000000001e-05

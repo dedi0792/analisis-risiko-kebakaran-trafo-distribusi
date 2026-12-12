@@ -1,0 +1,5 @@
+Opsi,f kejadian awal [/th],PFD proteksi arus lebih,P tangki pecah,P penyalaan,P hadir,P fatal di 3 m,f fatalitas termitigasi [/th],Memenuhi target 1e-5?
+"1. Beban lebih, tanpa tambahan",0.00489,0.1,0.3,0.5,0.5,1.0,3.6675000000000004e-05,Tidak
+2. + Bak penampung,0.00489,0.1,0.3,0.5,0.5,0.723,2.6502597470665778e-05,Tidak
+3. + Manajemen beban (ke kondisi A),0.000125,0.1,0.3,0.5,0.5,1.0,9.375e-07,Ya
+4. + Manajemen beban + bak penampung,0.000125,0.1,0.3,0.5,0.5,0.723,6.774692604975915e-07,Ya

@@ -1,0 +1,4 @@
+Kondisi,θh maks rata-rata [°C],P(θh > 120 °C) per hari,P(θh > 140 °C) per hari,Hari/tahun θh > 140 °C,Laju penuaan rata-rata V̄,Umur terpakai per tahun [tahun]
+"A. Normal (0,85)",79.308,0.0,0.0,0.0,0.025,0.025
+"B. Berat (1,05)",95.341,0.002,0.0,0.0,0.131,0.131
+"C. Beban lebih (1,25)",113.86,0.232,0.002,0.912,0.978,0.978
