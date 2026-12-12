@@ -1,6 +1,6 @@
 # Analisis Risiko Kebakaran Trafo Distribusi 20 kV akibat Beban Lebih
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/USERNAME/analisis-risiko-kebakaran-trafo-distribusi/blob/main/Analisis_Risiko_Kebakaran_Trafo_Distribusi.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/dedi0792/analisis-risiko-kebakaran-trafo-distribusi/blob/main/Analisis_Risiko_Kebakaran_Trafo_Distribusi.ipynb)
 
 **Model termal IEC 60076-7 + pemodelan konsekuensi *pool fire* + penilaian risiko (event tree, probit, LOPA) + *surrogate model* Machine Learning**
 
